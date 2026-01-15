@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <input type="text" name="" value="78" id="MWeight">
+    <input type="text" name="" value="1.69" id="MTall">
+    <input type="text" name="" value="95" id="JWeight">
+    <input type="text" name="" value="1.88" id="JTall">
+    <button id="btnTinh">
+        Tinh BMI
+    </button>
+    <script>
+
+        var btnTinh = document.getElementById("btnTinh");
+        btnTinh.onclick = () => {
+            var MWeight = document.getElementById("MWeight").value;
+            var MTall = document.getElementById("MTall").value;
+            var JWeight = document.getElementById("JWeight").value;
+            var JTall = document.getElementById("JTall").value;
+            var MBMI = (MWeight / (Math.pow(MTall, 2)));
+            var JBMI = (JWeight / (Math.pow(JTall, 2)));
+            console.log(MBMI);
+            console.log(JBMI);
+
+            var boolean = MBMI > JBMI;
+            if (boolean) {
+                console.log(`Marks BMI ${MBMI.toFixed(2)} is highe than Jonh ${JBMI.toFixed(2)}`);
+            }
+            else {
+                console.log(`Marks BMI ${MBMI.toFixed(2)} is lower than John ${JBMI.toFixed(2)}`);
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

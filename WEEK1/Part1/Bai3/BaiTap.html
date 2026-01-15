@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" name="" id="D1">
+    <input type="text" name="" id="D2">
+    <input type="text" name="" id="D3">
+    <input type="text" name="" id="K1">
+    <input type="text" name="" id="K2">
+    <input type="text" name="" id="K3">
+
+    <button id="btnTinh">Tinh </button>
+
+    <script>
+        var btnTinh = document.getElementById("btnTinh");
+
+        btnTinh.onclick = () => {
+            var D1 = Number(document.getElementById("D1").value);
+            var D2 = Number(document.getElementById("D2").value);
+            var D3 = Number(document.getElementById("D3").value);
+            var K1 = Number(document.getElementById("K1").value);
+            var K2 = Number(document.getElementById("K2").value);
+            var K3 = Number(document.getElementById("K3").value);
+
+            var argDophins = (D1 + D2 + D3) / 3;
+            console.log(argDophins);
+        }
+    </script>
+</body>
+
+</html>
